@@ -43,24 +43,6 @@ jobs:
           test -f dist/_redirects
           test -f dist/404.html
 
-      - name: 凭证诊断（不打印 token 值）
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          tok="$CLOUDFLARE_API_TOKEN"
-          echo "TOKEN_LEN=${#tok}"
-          trimmed=$(printf '%s' "$tok" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')
-          if [ "$tok" = "$trimmed" ]; then echo "TOKEN_WS=clean"; else echo "TOKEN_WS=has_whitespace"; fi
-          echo "ACCOUNT_ID_LEN=${#CLOUDFLARE_ACCOUNT_ID}"
-          echo "ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID"
-          echo "--- verify ---"
-          curl -s --max-time 20 -H "Authorization: Bearer $tok" https://api.cloudflare.com/client/v4/user/tokens/verify
-          echo ""
-          echo "--- accounts (via token) ---"
-          curl -s --max-time 20 -H "Authorization: Bearer $tok" https://api.cloudflare.com/client/v4/accounts | head -c 800
-          echo ""
-
       - name: 部署到 Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
