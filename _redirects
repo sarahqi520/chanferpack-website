@@ -11,3 +11,8 @@ http://chanferpack.com/* https://www.chanferpack.com/:splat 301
 /ar/index.html   /ar/   301
 /pt/index.html   /pt/   301
 /fr/index.html   /fr/   301
+
+# Brand landing pages (Sarah task 2): normalize /xx/brand/index.html -> /xx/brand/
+/en/brand/index.html   /en/brand/   301
+/ja/brand/index.html   /ja/brand/   301
+/ko/brand/index.html   /ko/brand/   301
