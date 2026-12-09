@@ -2018,45 +2018,129 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/markets/europe.html"/>
   </url>
   <url>
-    <loc>https://www.chanferpack.com/en/brand/</loc>
+    <loc>https://www.chanferpack.com/ar/brand/</loc>
     <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/about.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/about.html"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/en/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/es/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/fr/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
   </url>
   <url>
     <loc>https://www.chanferpack.com/ja/brand/</loc>
     <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/about.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/about.html"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
   </url>
   <url>
     <loc>https://www.chanferpack.com/ko/brand/</loc>
     <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/about.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/about.html"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/pt/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/ru/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
+  </url>
+  <url>
+    <loc>https://www.chanferpack.com/zh/brand/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.chanferpack.com/ar/brand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chanferpack.com/en/brand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.chanferpack.com/es/brand/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.chanferpack.com/fr/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.chanferpack.com/ja/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.chanferpack.com/ko/brand/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.chanferpack.com/pt/brand/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.chanferpack.com/ru/brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.chanferpack.com/zh/brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chanferpack.com/en/brand/"/>
   </url>
 </urlset>
