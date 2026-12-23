@@ -177,6 +177,7 @@
               <h4 style="font-size:15px;font-weight:700;margin-bottom:4px">Phone / WhatsApp</h4>
               <p style="font-size:14px;color:var(--gray-500)" itemprop="telephone"><a href="tel:+8613060985132" style="color:inherit;text-decoration:none">+86 130 6098 5132</a></p>
               <p style="font-size:13px;color:var(--gray-400)">WhatsApp & WeChat available · 24h response</p>
+              <a href="https://wa.me/8613060985132" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;padding:9px 18px;background:#25D366;color:#fff;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none">Chat on WhatsApp →</a>
             </div>
 
             <div style="padding:20px;border:1px solid var(--gray-200);border-radius:var(--radius)">
@@ -254,11 +255,12 @@
           <option value="">Select a solution...</option>
           <option value="bottle">Bottle Detergent Packaging Line</option>
           <option value="pouch">Pouch Detergent Packaging Line</option>
+          <option value="refill">Refill Pack Detergent Line</option>
+          <option value="spout">Spout Pouch Detergent Line</option>
           <option value="drum">Drum Detergent Packaging Line</option>
           <option value="multiple">Multiple Line Types</option>
           <option value="contract">Contract Packaging Service</option>
           <option value="other">Other / Not Sure</option>
-                        <option value="./ru/">🌐 RU</option>
         </select>
             </div>
             <div class="form-group">
@@ -424,6 +426,15 @@
   <!-- GA4 Event Tracking -->
   <script>
   document.addEventListener('DOMContentLoaded', function() {
+    // 0. Pre-select line type from CTA parameter (e.g. ?line=bottle)
+    var lineParam = new URLSearchParams(window.location.search).get('line');
+    if (lineParam) {
+      var lineSelect = document.getElementById('line_type');
+      if (lineSelect && Array.prototype.some.call(lineSelect.options, function(o) { return o.value === lineParam; })) {
+        lineSelect.value = lineParam;
+      }
+    }
+
     // 1. Track "Get a Quote" / "Get Quote" button clicks
     document.querySelectorAll('a[href*="contact.html"], .btn-primary[href*="contact"], .btn-primary-white[href*="contact"]').forEach(function(btn) {
       btn.addEventListener('click', function(e) {
@@ -435,7 +446,7 @@
     });
 
     // 2. Track WhatsApp floating button clicks
-    document.querySelectorAll('a[href*="whatsapp"], a[href*="18718916678"]').forEach(function(btn) {
+    document.querySelectorAll('a[href*="whatsapp"], a[href*="wa.me"], a[href*="18718916678"]').forEach(function(btn) {
       btn.addEventListener('click', function(e) {
         gtag('event', 'whatsapp_click', {
           'page_location': window.location.pathname
