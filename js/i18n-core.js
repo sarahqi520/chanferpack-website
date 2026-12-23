@@ -150,7 +150,7 @@ const I18N = {
     footer_brand_p: "Liquid Detergent Packaging Line Manufacturer since 2011.<br>ISO9001 Certified · National High-Tech Enterprise.",
     f_col1_h: "Solutions", f_col1_l1: "Bottle Detergent Line", f_col1_l2: "Pouch Detergent Line", f_col1_l3: "Drum Detergent Line", f_col1_l4: "All Equipment",
     f_col2_h: "Resources", f_col2_l1: "Guides & Comparisons", f_col2_l2: "Industries", f_col2_l3: "Global Projects",
-    f_col3_h: "Contact", f_phone: "+86 18718916678", f_email: "sarah@gzchanfer.com", f_web: "www.chanferpack.com", f_addr: "Guangzhou, China",
+    f_col3_h: "Contact", f_phone: "+86 19120153729", f_email: "sales6@gzchanfer.com", f_web: "www.chanferpack.com", f_addr: "Guangzhou, China",
     footer_copy: "© 2025 CHANFER Intelligent Equipment Co., Ltd. All rights reserved.",
     f_link_about: "About", f_link_contact: "Contact", f_link_privacy: "Privacy"
   },
@@ -237,7 +237,7 @@ const I18N = {
     footer_brand_p: "始于2011年液体洗涤剂包装线制造商。<br>ISO9001认证 · 国家高新技术企业。",
     f_col1_h: "解决方案", f_col1_l1: "瓶装洗涤剂线", f_col1_l2: "袋装洗涤剂线", f_col1_l3: "桶装洗涤剂线", f_col1_l4: "全部设备",
     f_col2_h: "资源", f_col2_l1: "选型指南与对比", f_col2_l2: "行业应用", f_col2_l3: "全球项目",
-    f_col3_h: "联系方式", f_phone: "+86 18718916678", f_email: "sarah@gzchanfer.com", f_web: "www.chanferpack.com", f_addr: "中国 广州",
+    f_col3_h: "联系方式", f_phone: "+86 19120153729", f_email: "sales6@gzchanfer.com", f_web: "www.chanferpack.com", f_addr: "中国 广州",
     footer_copy: "© 2025 广州长发智能装备有限公司 版权所有",
     f_link_about: "关于我们", f_link_contact: "联系我们", f_link_privacy: "隐私政策"
   },
@@ -342,7 +342,7 @@ const I18N = {
     f_col1_h: "Lösungen", f_col1_l1: "Flaschenwaschmittellinie", f_col1_l2: "Beutelwaschmittellinie",
     f_col1_l3: "Fasswaschmittellinie", f_col1_l4: "Alle Anlagen",
     f_col2_h: "Ressourcen", f_col2_l1: "Leitfäden & Vergleiche", f_col2_l2: "Branchen", f_col2_l3: "Globale Projekte",
-    f_col3_h: "Kontakt", f_phone: "+86 18718916678", f_email: "sarah@gzchanfer.com",
+    f_col3_h: "Kontakt", f_phone: "+86 19120153729", f_email: "sales6@gzchanfer.com",
     f_web: "www.chanferpack.com", f_addr: "Guangzhou, China",
     footer_copy: "© 2025 CHANFER Intelligent Equipment Co., Ltd. Alle Rechte vorbehalten."
   }

@@ -103,7 +103,7 @@ function switchLang(lang) {
 // ─── WhatsApp Floating Button ───
 (function() {
   const wa = document.createElement('a');
-  wa.href = 'https://wa.me/8618718916678?text=Hi%20CHANFER%2C%20I%20am%20interested%20in%20your%20detergent%20packaging%20line.';
+  wa.href = 'https://wa.me/8619120153729?text=Hi%20CHANFER%2C%20I%20am%20interested%20in%20your%20detergent%20packaging%20line.';
   wa.target = '_blank';
   wa.rel = 'noopener noreferrer';
   wa.className = 'whatsapp-float';
